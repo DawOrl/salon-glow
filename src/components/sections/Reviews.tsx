@@ -1,7 +1,7 @@
 import { Reveal } from "../ui/Reveal";
 import { Section } from "../ui/Section";
 import { Eyebrow } from "../ui/Eyebrow";
-import { reviews, salonRating } from "@/data/reviews";
+import { reviews } from "@/data/reviews";
 
 const sourceLabel: Record<string, string> = {
   google: "Google",
@@ -28,18 +28,8 @@ export function Reviews() {
         <Reveal className="lg:col-span-5">
           <Eyebrow index="05">Opinie</Eyebrow>
           <h2 className="mt-5 font-display text-display font-light text-ink">
-            Zaufały nam setki klientek
+            Co mówią klientki
           </h2>
-          <div className="mt-10 flex items-end gap-5">
-            <span className="font-display text-7xl leading-none font-light text-ink tabular-nums md:text-8xl">
-              {salonRating.average.toLocaleString("pl-PL")}
-            </span>
-            <span className="pb-2 text-sm text-muted">
-              <Stars rating={5} />
-              <br />
-              {salonRating.total} opinii w Google
-            </span>
-          </div>
         </Reveal>
 
         <Reveal delay={100} className="lg:col-span-7 lg:pt-16">

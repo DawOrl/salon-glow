@@ -1,7 +1,6 @@
 import { Button } from "../ui/Button";
 import { Container } from "../ui/Container";
 import { Photo } from "../ui/Photo";
-import { salonRating } from "@/data/reviews";
 import { salon } from "@/lib/salon";
 
 export function Hero() {
@@ -40,18 +39,6 @@ export function Hero() {
                 Zobacz cennik
               </Button>
             </div>
-
-            <p className="mt-9 flex items-center gap-3 text-sm text-muted">
-              <span aria-hidden className="tracking-[0.12em] text-champagne">
-                ★★★★★
-              </span>
-              <span>
-                <span className="font-medium text-ink">
-                  {salonRating.average.toLocaleString("pl-PL")}
-                </span>{" "}
-                / 5 · {salonRating.total} opinii klientów
-              </span>
-            </p>
           </div>
 
           {/* Zdjęcie w łuku okna kamienicy */}

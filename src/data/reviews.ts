@@ -1,10 +1,4 @@
-import type { Review, SalonRating } from "@/lib/types";
-
-/** Zbiorcza ocena: social proof przy heroku, opiniach i kreatorze rezerwacji. */
-export const salonRating: SalonRating = {
-  average: 4.9,
-  total: 621,
-};
+import type { Review } from "@/lib/types";
 
 export const reviews: Review[] = [
   {

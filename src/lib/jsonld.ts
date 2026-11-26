@@ -1,6 +1,5 @@
 import { salon } from "./salon";
 import { SITE_URL } from "./site";
-import { salonRating } from "@/data/reviews";
 import type { Service, ServiceCategory } from "./types";
 
 const dayMap: Record<string, string> = {
@@ -51,11 +50,6 @@ export function salonJsonLd() {
     },
     openingHoursSpecification: openingHoursSpec(),
     sameAs: Object.values(salon.socials).filter(Boolean),
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: salonRating.average,
-      reviewCount: salonRating.total,
-    },
   };
 }
 

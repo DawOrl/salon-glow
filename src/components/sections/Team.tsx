@@ -3,22 +3,6 @@ import { Section } from "../ui/Section";
 import { Eyebrow } from "../ui/Eyebrow";
 import { Photo } from "../ui/Photo";
 import { team } from "@/data/team";
-import type { StaffMember } from "@/lib/types";
-
-function Rating({ person }: { person: StaffMember }) {
-  if (!person.rating) return null;
-  return (
-    <span className="text-sm text-muted">
-      <span aria-hidden className="text-champagne">
-        ★
-      </span>{" "}
-      <span className="tabular-nums text-ink">
-        {person.rating.toLocaleString("pl-PL", { minimumFractionDigits: 1 })}
-      </span>
-      {person.reviewCount ? ` · ${person.reviewCount} opinii` : ""}
-    </span>
-  );
-}
 
 /** Zespół: założycielka wyróżniona szerokim kadrem, reszta w rzędzie. */
 export function Team() {
@@ -54,7 +38,6 @@ export function Team() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-line pt-5">
               <p className="text-sm text-ink-soft">{lead.specialties.join(" · ")}</p>
-              <Rating person={lead} />
             </div>
           </div>
         </article>
@@ -74,7 +57,6 @@ export function Team() {
                 </div>
                 <div className="mt-5 flex items-baseline justify-between gap-3">
                   <h3 className="font-display text-xl text-ink">{person.name}</h3>
-                  <Rating person={{ ...person, reviewCount: undefined }} />
                 </div>
                 <p className="mt-1 font-display text-sm italic text-terracotta-ink">
                   {person.role}

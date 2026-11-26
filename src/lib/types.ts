@@ -43,8 +43,6 @@ export interface StaffMember {
   bio: string;
   /** Ścieżka do /public (docelowo statyczny import). */
   photo: string;
-  rating?: number;
-  reviewCount?: number;
   instagram?: string;
   /** Kategorie usług, które obsługuje. */
   categoryIds: string[];
@@ -79,11 +77,6 @@ export interface Review {
   serviceId?: string;
   staffId?: string;
   source: ReviewSource;
-}
-
-export interface SalonRating {
-  average: number;
-  total: number;
 }
 
 /** Slot terminu: w MVP dane mockowane; docelowo z bazy/kalendarza. */

@@ -354,12 +354,6 @@ export function BookingWizard({
                         <span className="min-w-0">
                           <span className="block font-medium text-ink">{person.name}</span>
                           <span className="mt-0.5 block text-sm text-muted">{person.role}</span>
-                          {person.rating && (
-                            <span className="mt-0.5 block text-xs text-muted">
-                              <span aria-hidden className="text-champagne">★</span>{" "}
-                              {person.rating.toLocaleString("pl-PL", { minimumFractionDigits: 1 })}
-                            </span>
-                          )}
                         </span>
                       </label>
                     );

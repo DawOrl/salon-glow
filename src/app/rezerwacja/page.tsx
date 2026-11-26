@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { BookingWizard } from "@/components/booking/BookingWizard";
-import { salonRating } from "@/data/reviews";
 import { todayInWarsaw } from "@/lib/slots";
 
 export const metadata: Metadata = {
@@ -32,13 +31,6 @@ export default async function ReservationPage({
               potwierdzimy telefonicznie lub mailowo.
             </p>
           </div>
-          <p className="flex items-center gap-2 text-sm text-muted md:pb-2">
-            <span aria-hidden className="tracking-[0.12em] text-champagne">
-              ★★★★★
-            </span>
-            {salonRating.average.toLocaleString("pl-PL")} / 5 · {salonRating.total}{" "}
-            opinii
-          </p>
         </div>
 
         <div className="mt-12 border-t border-line pt-10">
